@@ -2,6 +2,12 @@
 
 All notable changes to `blackpig-creatif/sceau` are documented in this file.
 
+## v2.0.3 - 2026-12-15
+
+### Changed
+
+- Allow `blackpig-creatif/chambre-noir` ^3.0 alongside ^2.0. Sceau only uses ChambreNoir's `RetouchMediaUpload` and `SocialImageConversion`, neither of which changes in 3.0. Nothing else in this release.
+
 ## v2.0.2 - 2026-11-05
 
 ### Added
